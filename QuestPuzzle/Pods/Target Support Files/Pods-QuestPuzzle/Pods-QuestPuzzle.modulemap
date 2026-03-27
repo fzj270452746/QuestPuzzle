@@ -1,0 +1,6 @@
+framework module Pods_QuestPuzzle {
+  umbrella header "Pods-QuestPuzzle-umbrella.h"
+
+  export *
+  module * { export * }
+}
